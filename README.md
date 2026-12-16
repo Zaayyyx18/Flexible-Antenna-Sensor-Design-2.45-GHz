@@ -24,6 +24,34 @@ The main objectives of this project are:
 6. To understand electromagnetic simulation and evaluate antenna characteristics using ANSYS HFSS.
 7. To explore the potential of flexible antenna sensors in wireless sensing and IoT applications.
 
+## Project Background and Working Principle
+
+### Background
+
+Antennas are essential components of wireless communication systems because they enable the transmission and reception of electromagnetic waves.
+
+Conventional antennas are generally designed using rigid substrates, whereas flexible antennas offer the possibility of conforming to curved or deformable surfaces. This makes them useful for applications involving wearable electronics, smart packaging, IoT devices and wireless sensing.
+
+This project explores antenna design in the 2.45 GHz frequency range and the broader concept of flexible antenna sensors for wireless applications.
+
+### Working Principle
+
+A flexible antenna performs two important functions:
+
+1. **Wireless communication:** It converts electrical signals into electromagnetic waves for wireless transmission and receives electromagnetic waves from the surrounding environment.
+
+2. **Wireless sensing:** Mechanical deformation, such as bending, can change the antenna's physical geometry and electrical characteristics. These changes can influence its resonant frequency and reflection coefficient (S11), which can be studied to understand the sensing response.
+
+### Role of RF Analysis
+
+The electromagnetic behaviour and performance of an antenna can be studied through parameters such as:
+
+- **Resonant Frequency:** The frequency at which the antenna exhibits its intended resonant behaviour.
+- **Reflection Coefficient (S11):** Indicates how much of the incident signal is reflected at the antenna input.
+- **Radiation Pattern:** Describes how electromagnetic energy is radiated in different directions.
+- **Gain:** Represents the antenna's directional radiation performance.
+- **Electric Field Distribution:** Shows the electric-field behaviour around the antenna structure.
+
 ## Technical Areas
 
 - Wireless Communication
