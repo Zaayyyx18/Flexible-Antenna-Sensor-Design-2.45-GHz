@@ -167,6 +167,29 @@ Together, these analyses form the basis for evaluating the antenna's RF performa
 
 **Note:** Exact numerical values for minimum S11, resonant frequency and maximum gain will be added after verifying the readable simulation markers and plots from the original report.
 
+## Individual Contribution
+
+This project was carried out as collaborative academic project work, involving antenna design concepts, electromagnetic simulation and RF performance analysis for wireless communication applications.
+
+My contributions included:
+
+- Actively participated in collaborative project discussions and technical analysis.
+- Developed an understanding of the antenna geometry, design parameters and feeding structure.
+- Studied the electromagnetic behaviour of the antenna and its relevance to 2.45 GHz wireless applications.
+- Contributed to analysing and interpreting the documented HFSS simulation results.
+- Examined important RF characteristics, including S11, electric-field distribution, radiation patterns and gain.
+- Explored flexible antenna technology and its potential applications in wireless sensing and IoT.
+
+### Key Learning Outcomes
+
+Through this project, I gained technical exposure to:
+
+- Fundamentals of RF and antenna engineering.
+- Antenna design concepts for wireless applications.
+- Electromagnetic simulation using ANSYS HFSS.
+- Interpretation of antenna S-parameters and radiation characteristics.
+- Flexible antenna sensor concepts and their potential applications.
+
 ## Technical Areas
 
 - Wireless Communication
