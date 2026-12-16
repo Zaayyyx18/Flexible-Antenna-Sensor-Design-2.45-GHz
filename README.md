@@ -88,6 +88,32 @@ The following parameters are taken from the antenna-design section of the projec
 
 The project report contains differing substrate descriptions in its antenna-design section and HFSS parameter list. The material, dielectric constant and thickness will be verified against the original simulation setup before being included as final specifications.
 
+## Antenna Geometry and Design Parameters
+
+The antenna geometry consists of a ground plane, dielectric substrate and radiating patch with a feed-line structure. The following figures present the geometry and dimensions documented in the project report.
+
+### 1. Ground Plane
+
+![Ground Plane](images/01_ground_plane.png)
+
+*Figure 1: Ground plane with dimensions of 60 × 60 mm.*
+
+### 2. Dielectric Substrate
+
+![Substrate](images/02_substrate.png)
+
+*Figure 2: Dielectric substrate with dimensions of 60 × 60 mm.*
+
+### 3. Patch and Feed-Line Geometry
+
+![Patch Geometry and HFSS Parameters](images/03_patch_corrected_width_and_feed_marker.png)
+
+*Figure 3: Patch geometry, feed-line structure and design parameters used in the HFSS setup.*
+
+The reported patch dimensions are 29.8 mm × 38 mm. The feed-line width is 3 mm. The patch cut dimensions are 5 mm and 9.5 mm.
+
+**Note:** The figures are separated and annotated versions of the geometry documented in the project report. They are not independent CAD exports.
+
 ## HFSS Simulation and RF Analysis
 
 ### Simulation Overview
