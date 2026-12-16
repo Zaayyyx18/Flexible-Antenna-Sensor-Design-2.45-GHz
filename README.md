@@ -52,6 +52,42 @@ The electromagnetic behaviour and performance of an antenna can be studied throu
 - **Gain:** Represents the antenna's directional radiation performance.
 - **Electric Field Distribution:** Shows the electric-field behaviour around the antenna structure.
 
+## Antenna Design Specifications
+
+### Design Overview
+
+The project includes a Bluetooth-oriented antenna design intended for wireless applications in the 2.45 GHz frequency range.
+
+The antenna geometry and its electromagnetic characteristics are studied as part of the RF design and simulation process.
+
+### Design Parameters
+
+The following parameters are taken from the antenna-design section of the project report.
+
+| Parameter | Reported Value |
+|---|---:|
+| Intended application | Bluetooth / Wireless |
+| Operating frequency mentioned in design description | 2.45 GHz |
+| HFSS design frequency | 2.4 GHz |
+| HFSS simulation range | 2–5 GHz |
+| Substrate dimensions | 60 × 60 mm |
+| Patch dimensions | 29.8 × 38 mm |
+| Feed-line width | 3 mm |
+| Feed-line length | 30 mm |
+| Feed cut width | 5 mm |
+| Feed cut length | 9.5 mm |
+
+### Design and Simulation Software
+
+- ANSYS HFSS
+- Electromagnetic modelling and simulation
+- Antenna geometry and feeding-structure analysis
+- RF performance evaluation
+
+### Substrate Information
+
+The project report contains differing substrate descriptions in its antenna-design section and HFSS parameter list. The material, dielectric constant and thickness will be verified against the original simulation setup before being included as final specifications.
+
 ## Technical Areas
 
 - Wireless Communication
