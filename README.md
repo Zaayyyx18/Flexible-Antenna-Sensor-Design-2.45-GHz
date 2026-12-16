@@ -88,6 +88,47 @@ The following parameters are taken from the antenna-design section of the projec
 
 The project report contains differing substrate descriptions in its antenna-design section and HFSS parameter list. The material, dielectric constant and thickness will be verified against the original simulation setup before being included as final specifications.
 
+## HFSS Simulation and RF Analysis
+
+### Simulation Overview
+
+ANSYS HFSS (High Frequency Structure Simulator) was used in the project to study the electromagnetic behaviour of the antenna.
+
+The antenna geometry was modelled and its RF characteristics were evaluated through electromagnetic simulation. The analysis focused on understanding the antenna's resonant behaviour, field distribution and radiation characteristics.
+
+### Simulation and Analysis Workflow
+
+The documented design and simulation process can be represented through the following stages:
+
+1. **Antenna Geometry:** Study and define the antenna structure, including its patch, substrate, ground plane and feeding arrangement.
+2. **Material and Design Parameters:** Define the relevant geometrical and material properties of the antenna model.
+3. **Electromagnetic Simulation:** Analyse the antenna structure using ANSYS HFSS.
+4. **S-Parameter Analysis:** Examine the reflection coefficient (S11) to study the antenna's input reflection and resonant behaviour.
+5. **Electric Field Analysis:** Visualise the electric-field distribution around the antenna structure.
+6. **Radiation Analysis:** Examine the radiation pattern and gain characteristics to understand the antenna's radiation behaviour.
+
+### RF Parameters Investigated
+
+| Parameter | Purpose |
+|---|---|
+| S11 (Reflection Coefficient) | Evaluates input reflection and resonant behaviour |
+| Electric Field Distribution | Visualises the electromagnetic field around the antenna |
+| Radiation Pattern | Describes the directional radiation characteristics |
+| Maximum Gain | Evaluates the antenna's peak directional gain |
+
+### Simulation Outputs
+
+The project report documents the following HFSS outputs:
+
+- Antenna geometry model
+- S11 reflection coefficient plot
+- Electric-field distribution
+- Radiation plot
+- Maximum-gain plot
+- Radiation pattern
+
+These outputs provide a basis for understanding the electromagnetic behaviour and RF performance of the designed antenna.
+
 ## Technical Areas
 
 - Wireless Communication
