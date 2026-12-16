@@ -12,6 +12,18 @@ The project connects key concepts from RF engineering and wireless communication
 
 The project report covers two antenna-design studies. This portfolio gives particular attention to the Bluetooth-oriented antenna design and its HFSS simulation analysis, while documenting the broader flexible antenna sensor work as part of the original project.
 
+## Project Objectives
+
+The main objectives of this project are:
+
+1. To study the fundamental principles and design considerations of flexible antennas for IoT applications.
+2. To understand how antenna properties such as resonant frequency and impedance can be used for sensing applications.
+3. To explore flexible dielectric substrates and conductive materials used in antenna development.
+4. To study fabrication techniques for flexible antennas, including screen printing, flexography, inkjet printing and embroidery.
+5. To examine antenna design for 2.45 GHz wireless applications, including Bluetooth-oriented antenna concepts.
+6. To understand electromagnetic simulation and evaluate antenna characteristics using ANSYS HFSS.
+7. To explore the potential of flexible antenna sensors in wireless sensing and IoT applications.
+
 ## Technical Areas
 
 - Wireless Communication
