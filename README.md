@@ -129,6 +129,44 @@ The project report documents the following HFSS outputs:
 
 These outputs provide a basis for understanding the electromagnetic behaviour and RF performance of the designed antenna.
 
+## Results and RF Performance Analysis
+
+The antenna simulation results were examined to understand the electromagnetic behaviour and RF performance of the designed structure.
+
+### 1. Reflection Coefficient (S11)
+
+The S11 plot represents the reflection coefficient at the antenna input.
+
+- It helps identify the resonant behaviour of the antenna.
+- A lower S11 value indicates less reflected power at the input.
+- The reported simulation plot shows a distinct resonance response in the intended operating-frequency region.
+
+### 2. Electric Field Distribution
+
+The electric-field distribution provides a visual representation of the electromagnetic field around the antenna structure.
+
+It helps in understanding the field behaviour and its distribution across the antenna geometry.
+
+### 3. Radiation Characteristics
+
+The radiation plot and radiation pattern are used to examine how electromagnetic energy is radiated by the antenna in different directions.
+
+These characteristics are important for understanding the antenna's suitability for wireless communication applications.
+
+### 4. Maximum Gain
+
+The maximum-gain plot represents the variation of the antenna's peak gain over the frequency range.
+
+Gain is an important antenna parameter because it describes the antenna's directional radiation performance.
+
+### Overall Observation
+
+The simulation results provide insight into the antenna's resonant behaviour, input reflection, electromagnetic field distribution and radiation characteristics.
+
+Together, these analyses form the basis for evaluating the antenna's RF performance for the intended 2.45 GHz wireless application.
+
+**Note:** Exact numerical values for minimum S11, resonant frequency and maximum gain will be added after verifying the readable simulation markers and plots from the original report.
+
 ## Technical Areas
 
 - Wireless Communication
