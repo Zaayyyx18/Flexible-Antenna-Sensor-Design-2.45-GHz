@@ -77,6 +77,14 @@ The following parameters are taken from the antenna-design section of the projec
 | Feed cut width | 5 mm |
 | Feed cut length | 9.5 mm |
 
+## Hardware Components
+
+The project uses flexible substrate materials, conductive antenna elements, RF feeding components, and measurement equipment for antenna fabrication and characterization.
+
+For a detailed description of the hardware components and their functions, refer to:
+
+[Hardware Used in the Project](design/hardware_used.md)
+
 ### Design and Simulation Software
 
 - ANSYS HFSS
