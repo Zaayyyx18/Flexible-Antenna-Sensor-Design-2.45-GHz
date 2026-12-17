@@ -35,3 +35,20 @@ The radiation pattern illustrates the three-dimensional distribution of electrom
 ### 4.2 Three-Dimensional Radiation Pattern – View 2
 
 ![3D Radiation Pattern View 2](images/Radiation_plot_14b_enhanced.png)
+
+
+## 5. Antenna Gain and Radiation Characteristics
+
+This section presents the simulated antenna gain and its radiation characteristics. These results help evaluate the antenna's radiation performance and directional behavior.
+
+### 5.1 Maximum Gain Plot
+
+The maximum gain plot illustrates the variation of antenna gain across the simulated frequency range. It helps identify the frequency region where the antenna achieves its highest simulated gain.
+
+![Maximum Gain Plot](images/Maximum_gain_plot_enhanced.png)
+
+### 5.2 Two-Dimensional Radiation Pattern
+
+The two-dimensional radiation pattern represents the antenna's directional radiation characteristics in a polar plot. It provides a view of how the radiated field varies with observation angle.
+
+![2D Radiation Pattern](images/Radiation_pattern_enhanced.png)
