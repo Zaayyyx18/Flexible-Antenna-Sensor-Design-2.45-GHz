@@ -165,41 +165,76 @@ These outputs provide a basis for understanding the electromagnetic behaviour an
 
 ## Results and RF Performance Analysis
 
-The antenna simulation results were examined to understand the electromagnetic behaviour and RF performance of the designed structure.
+The electromagnetic performance of the antenna was investigated using ANSYS HFSS. The simulation results were analysed to understand the antenna's resonant behaviour, impedance characteristics, electric-field distribution, radiation properties and gain.
 
-### 1. Reflection Coefficient (S11)
+The following sections explain the important observations obtained from the simulation outputs.
 
-The S11 plot represents the reflection coefficient at the antenna input.
+### 1. Reflection Coefficient (S11) Analysis
 
-- It helps identify the resonant behaviour of the antenna.
-- A lower S11 value indicates less reflected power at the input.
-- The reported simulation plot shows a distinct resonance response in the intended operating-frequency region.
+The reflection coefficient (S11) is an important parameter used to evaluate the impedance-matching characteristics of an antenna.
+
+The HFSS simulation produces an S11 response with a distinct dip in the intended operating-frequency region. This indicates the antenna's resonant behaviour and identifies the frequency region where input reflection is reduced.
+
+A lower S11 value indicates that a smaller portion of the incident signal is reflected back towards the source.
+
+**Key observations:**
+- The S11 response identifies the antenna's resonant region.
+- The dip in the curve indicates reduced input reflection.
+- The result helps evaluate the antenna's impedance-matching performance.
 
 ### 2. Electric Field Distribution
 
-The electric-field distribution provides a visual representation of the electromagnetic field around the antenna structure.
+The electric-field distribution illustrates how the electromagnetic field is distributed around the antenna structure.
 
-It helps in understanding the field behaviour and its distribution across the antenna geometry.
+The HFSS field visualisation provides an understanding of the field behaviour around the radiating element and its feeding region.
+
+**Key observations:**
+- The electric field is distributed around the antenna structure.
+- The field visualisation helps identify regions of stronger electromagnetic-field activity.
+- It provides insight into the antenna's electromagnetic behaviour during operation.
 
 ### 3. Radiation Characteristics
 
-The radiation plot and radiation pattern are used to examine how electromagnetic energy is radiated by the antenna in different directions.
+The radiation characteristics describe how electromagnetic energy is distributed in space when the antenna operates.
 
-These characteristics are important for understanding the antenna's suitability for wireless communication applications.
+The HFSS radiation plot provides a three-dimensional representation of the simulated radiation behaviour.
 
-### 4. Maximum Gain
+**Key observations:**
+- The radiation plot illustrates the spatial distribution of radiated electromagnetic energy.
+- The three-dimensional visualisation helps examine the antenna's radiation characteristics.
+- Radiation analysis is useful for understanding the antenna's suitability for wireless communication applications.
 
-The maximum-gain plot represents the variation of the antenna's peak gain over the frequency range.
+### 4. Maximum Gain Analysis
 
-Gain is an important antenna parameter because it describes the antenna's directional radiation performance.
+The maximum-gain plot illustrates how the antenna's peak gain varies with frequency.
 
-### Overall Observation
+Gain is an important parameter for evaluating the directional radiation performance of an antenna. The simulated plot shows the variation in gain across the investigated frequency range.
 
-The simulation results provide insight into the antenna's resonant behaviour, input reflection, electromagnetic field distribution and radiation characteristics.
+**Key observations:**
+- The gain response varies with operating frequency.
+- The plot indicates a frequency region where the antenna achieves higher gain.
+- Maximum-gain analysis helps evaluate the antenna's radiation performance.
 
-Together, these analyses form the basis for evaluating the antenna's RF performance for the intended 2.45 GHz wireless application.
+### 5. Radiation Pattern Analysis
 
-**Note:** Exact numerical values for minimum S11, resonant frequency and maximum gain will be added after verifying the readable simulation markers and plots from the original report.
+The radiation pattern represents the directional distribution of electromagnetic energy radiated by the antenna.
+
+The simulated polar radiation pattern provides a visual representation of the antenna's radiation behaviour in different directions.
+
+**Key observations:**
+- The radiation pattern illustrates the antenna's directional radiation characteristics.
+- It helps understand how radiated energy is distributed around the antenna.
+- The pattern provides additional information for evaluating the antenna's potential wireless applications.
+
+### 6. Overall Simulation Observations
+
+The HFSS simulation provides a combined understanding of the antenna's electromagnetic and radiation characteristics.
+
+The analysis of S11, electric-field distribution, radiation characteristics and gain helps evaluate different aspects of antenna performance.
+
+Together, these results demonstrate the importance of electromagnetic simulation in antenna design and provide a foundation for further RF characterization and performance evaluation.
+
+**Note:** The observations in this section are based on the available HFSS simulation plots. Exact numerical performance values should be reported only when they can be verified from readable plot markers or measurement data.
 
 ## Individual Contribution
 
