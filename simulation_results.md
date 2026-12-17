@@ -23,3 +23,15 @@ The electric field distribution illustrates the electromagnetic field behavior a
 ### View 2 – Electric Field Pattern
 
 ![Electric Field Pattern View 2](images/Electric_field_pattern_13b_no_tag.png)
+
+## 4. Radiation Pattern Analysis
+
+The radiation pattern illustrates the three-dimensional distribution of electromagnetic energy radiated by the antenna. It provides a visual representation of the antenna's radiation characteristics and spatial field distribution.
+
+### 4.1 Three-Dimensional Radiation Pattern – View 1
+
+![3D Radiation Pattern View 1](images/Radiation_plot_enhanced.png)
+
+### 4.2 Three-Dimensional Radiation Pattern – View 2
+
+![3D Radiation Pattern View 2](images/Radiation_plot_14b_enhanced.png)
