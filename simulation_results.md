@@ -52,3 +52,18 @@ The maximum gain plot illustrates the variation of antenna gain across the simul
 The two-dimensional radiation pattern represents the antenna's directional radiation characteristics in a polar plot. It provides a view of how the radiated field varies with observation angle.
 
 ![2D Radiation Pattern](images/Radiation_pattern_enhanced.png)
+
+## 6. Simulation Summary
+
+The simulation results provide an overview of the antenna's electromagnetic behavior and performance characteristics.
+
+The documented results include:
+
+- Antenna structure modeled using Ansys HFSS.
+- Reflection coefficient (S11) analysis.
+- Electric field distribution.
+- Three-dimensional radiation pattern.
+- Maximum gain characteristics.
+- Two-dimensional radiation pattern.
+
+Together, these simulation outputs help assess the antenna's electromagnetic performance and provide a basis for further design evaluation and optimization.
